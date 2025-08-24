@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up Form</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f5f7fa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    form {
+        background: #ffffff;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        width: 100%;
+        max-width: 600px;
+    }
+
+    form h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+    }
+
+    .form-group label {
+        font-weight: 600;
+        color: #555;
+    }
+
+    .form-control {
+        width: 100%;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        padding: 10px 15px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+        border-color: #4e73df;
+        box-shadow: 0 0 5px rgba(78,115,223,0.5);
+        outline: none;
+    }
+
+    select.form-control {
+        height: 45px;
+    }
+
+    button.btn-primary {
+        width: 100%;
+        padding: 12px;
+        background: #4e73df;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #fff;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    button.btn-primary:hover {
+        background: #2e59d9;
+        box-shadow: 0 5px 15px rgba(78,115,223,0.4);
+    }
+
+    .form-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .form-group.col-md-6, .form-group.col-md-4 {
+        flex: 1;
+    }
+
+    @media (max-width: 576px) {
+        .form-row {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+<body>
+
+<form action="/post-crud" method="post">
+    <h2>Sign Up</h2>
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" name="email">
+        </div>
+        <div class="form-group col-md-6">
+            <label for="password">Password</label>
+            <input type="password" class="form-control" id="password" name="password">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            <label for="firstName">First Name</label>
+            <input type="text" class="form-control" id="firstName" name="firstName">
+        </div>
+        <div class="form-group col-md-6">
+            <label for="lastName">Last Name</label>
+            <input type="text" class="form-control" id="lastName" name="lastName">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-4">
+            <label for="phoneNumber">Phone Number</label>
+            <input type="text" class="form-control" id="phoneNumber" name="phoneNumber">
+        </div>
+        <div class="form-group col-md-4">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" class="form-control">
+                <option selected value="0">Male</option>
+                <option value="1">Female</option>
+            </select>
+        </div>
+        <div class="form-group col-md-4">
+            <label for="roleId">Role</label>
+            <select id="roleId" name="roleId" class="form-control">
+                <option selected value="1">Admin</option>
+                <option value="2">Doctor</option>
+                <option value="3">Patient</option>
+            </select>
+        </div>
+    </div>
+
+    <button type="submit" class="btn-primary">Sign Up</button>
+</form>
+
+</body>
+</html>
